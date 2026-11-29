@@ -1,0 +1,23 @@
+{
+  "schema": "fc-packet/2026.10",
+  "day": "2026-11-29",
+  "season": "2026-27-rolling",
+  "built_at": "2026-11-29T04:33:28Z",
+  "packet.json": "8f2ab7aba29797601066f84a1998ce2e670fb466df6f8ff3bcf5f4a8282aeff0",
+  "packet.md": "7eeade6ac07cde021850923b72a6f0e22cb9d5182bb3a0528142c06ed772a12b",
+  "attribution.json": "badf28e62321c5aba2a700944ff49b2be19dfab4ebabf32d865c386dadea891b",
+  "raw": {
+    "macro_series.json": "634c2d240e5d38716f2890db91b6de43ec6eb71b0898c2a9f18480828586a422",
+    "wikipedia_polls.json": "7293c457da8e3462ecb6ca03a514e1cdf4145459e448d24edf70960de4c08d16"
+  },
+  "sections": {
+    "wikipedia_polls": "ok",
+    "prediction_markets": "unavailable",
+    "gdelt_headlines": "unavailable",
+    "macro_series": "ok"
+  },
+  "section_reasons": {
+    "prediction_markets": "no market mapping configured",
+    "gdelt_headlines": "'\"U.S. Bureau of Labor Statistics\" CPI-U sourcelang:english': ValueError: non-JSON body: 'One or more of your keywords contained an illegal character. To use a dash in a '; '\"Federal Open Market Committee\" FOMC sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"U.S. Bureau of Labor Statistics\" Total sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"Federal Reserve Board\" 10-year sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"government shutdown\" OR \"lapse in appropriations\" OR \"continuing resolution\" sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"National Defense Authorization Act\" OR NDAA sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"Speaker of the House\" election ballot sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; 'LMArena OR \"Chatbot Arena\" leaderboard sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"context window\" \"million tokens\" model release sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"open-weight\" OR \"open weights\" LMArena sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests"
+  }
+}
