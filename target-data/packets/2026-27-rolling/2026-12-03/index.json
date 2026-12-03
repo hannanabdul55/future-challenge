@@ -1,0 +1,23 @@
+{
+  "schema": "fc-packet/2026.10",
+  "day": "2026-12-03",
+  "season": "2026-27-rolling",
+  "built_at": "2026-12-03T22:48:44Z",
+  "packet.json": "6e9953cdda4a4ce1fa747fc39bfbc1fa4f0305d2b1a0fa0f21c42ac209ac049a",
+  "packet.md": "4a90e94fc238665b5564b2597c9f8070e98fa487dac2c0124828d7b07cf143a4",
+  "attribution.json": "1568746324f0e7c9a6826c4fed903f90c4e3512ea19711311c77fb79f19c5438",
+  "raw": {
+    "macro_series.json": "39ba81e33ff777f116e6a8f7961cbfa33a9ea1b3e4f1d5be91a6f7debaea949b",
+    "wikipedia_polls.json": "767fe7b2cd07165c57d2db040ab073deac21c1ae5c730961c89d02e76b38e77a"
+  },
+  "sections": {
+    "wikipedia_polls": "ok",
+    "prediction_markets": "unavailable",
+    "gdelt_headlines": "unavailable",
+    "macro_series": "ok"
+  },
+  "section_reasons": {
+    "prediction_markets": "no market mapping configured",
+    "gdelt_headlines": "'\"U.S. Bureau of Labor Statistics\" CPI-U sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"U.S. Bureau of Labor Statistics\" Total sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"Federal Reserve Board\" 10-year sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"government shutdown\" OR \"lapse in appropriations\" OR \"continuing resolution\" sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"National Defense Authorization Act\" OR NDAA sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"Speaker of the House\" election ballot sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; 'LMArena OR \"Chatbot Arena\" leaderboard sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"open-weight\" OR \"open weights\" LMArena sourcelang:english': ValueError: non-JSON body: \"Queries containing OR'd terms must be surrounded by ().\\n\""
+  }
+}

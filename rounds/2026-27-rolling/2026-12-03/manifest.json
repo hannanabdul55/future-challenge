@@ -1,0 +1,28 @@
+{
+  "round_id": "2026-27-rolling-2026-12-03",
+  "kind": "daily",
+  "season": "2026-27-rolling",
+  "day": "2026-12-03",
+  "rules_version": "2026.10",
+  "T_open": "2026-12-03T00:00:00Z",
+  "T_commit": "2026-12-03T12:00:00Z",
+  "T_reveal": "2026-12-03T18:00:00Z",
+  "questions_hash": "2d04529e3c4a034fe77dc381c93ea22ca1ea4a31d575009caca1f6d32c04de33",
+  "season_manifest_sha256": "5909c36d5b3df6f70f9aa945018ca316bceb42103d745c5e17cb2611ff7d59d9",
+  "packet": {
+    "path": "target-data/packets/2026-27-rolling/2026-12-03",
+    "index_sha256": "c849913f2554e7011fb8044d2febe6a8b0cb570dfe0b732eae46002ff6b86f87",
+    "packet_json_sha256": "6e9953cdda4a4ce1fa747fc39bfbc1fa4f0305d2b1a0fa0f21c42ac209ac049a",
+    "packet_md_sha256": "4a90e94fc238665b5564b2597c9f8070e98fa487dac2c0124828d7b07cf143a4",
+    "built_at": "2026-12-03T22:48:44Z"
+  },
+  "drand": {
+    "chain": "quicknet",
+    "round": 34484213,
+    "expected_time": "2026-12-03T00:00:03Z"
+  },
+  "hub_secret_commitment": null,
+  "runner_image_digest": null,
+  "evaluator_image_digest": null,
+  "published_at": "2026-12-03T22:48:44Z"
+}
