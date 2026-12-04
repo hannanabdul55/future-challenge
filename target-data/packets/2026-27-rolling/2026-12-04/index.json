@@ -1,0 +1,23 @@
+{
+  "schema": "fc-packet/2026.10",
+  "day": "2026-12-04",
+  "season": "2026-27-rolling",
+  "built_at": "2026-12-04T01:13:05Z",
+  "packet.json": "4033e0f4d98160db04df65a35f3fd87119011f1d26819712afa971f83a4c5e8d",
+  "packet.md": "2d5531a7f1dc7b0c2a2d801baecbf6b5d771f10e0c0de92512df03c8794d777e",
+  "attribution.json": "548c0a9aa727a9d02f18ecc7e32c3077ef23467508319c9fd14f9df7d142f60d",
+  "raw": {
+    "macro_series.json": "39ba81e33ff777f116e6a8f7961cbfa33a9ea1b3e4f1d5be91a6f7debaea949b",
+    "wikipedia_polls.json": "2b71c0b5ad8fb03f84d45956e62d7cbdb9a147aa1bd08774f0cf61fc53ea7720"
+  },
+  "sections": {
+    "wikipedia_polls": "ok",
+    "prediction_markets": "unavailable",
+    "gdelt_headlines": "unavailable",
+    "macro_series": "ok"
+  },
+  "section_reasons": {
+    "prediction_markets": "no market mapping configured",
+    "gdelt_headlines": "'\"U.S. Bureau of Labor Statistics\" CPI-U sourcelang:english': ValueError: non-JSON body: 'One or more of your keywords contained an illegal character. To use a dash in a '; '\"Federal Open Market Committee\" FOMC sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"U.S. Bureau of Labor Statistics\" Total sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"U.S. Bureau of Economic Analysis\" PCE sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"U.S. Bureau of Labor Statistics\" Unemployment sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"Federal Reserve Board\" 10-year sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"government shutdown\" OR \"lapse in appropriations\" OR \"continuing resolution\" sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"National Defense Authorization Act\" OR NDAA sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"Speaker of the House\" election ballot sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; 'LMArena OR \"Chatbot Arena\" leaderboard sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"context window\" \"million tokens\" model release sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"open-weight\" OR \"open weights\" LMArena sourcelang:english': ValueError: non-JSON body: \"Queries containing OR'd terms must be surrounded by ().\\n\""
+  }
+}
