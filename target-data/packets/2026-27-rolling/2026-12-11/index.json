@@ -1,0 +1,24 @@
+{
+  "schema": "fc-packet/2026.10",
+  "day": "2026-12-11",
+  "season": "2026-27-rolling",
+  "built_at": "2026-12-11T12:49:07Z",
+  "packet.json": "0c8eaaa280236df2f7e5264502cde51a226670e460c8bc108b5f08b0c935e30c",
+  "packet.md": "e025dac111263c635a6d3f511a968fa2ba33085af0de19ddde9cf681af15f4a7",
+  "attribution.json": "809357a69a7a3d471322689cb689201362a8381246ac7832a6da05b3cfb25084",
+  "raw": {
+    "gdelt_headlines.json": "cc982fb5ed205b077cd6fe5e333199ba67b088bff2321dbba8378cccf7899e1c",
+    "macro_series.json": "e2242410d2d6f8f1c736f375f5ae3c3b7cf13bd401b65a91084993e3739057d8",
+    "wikipedia_polls.json": "e0bdf93ee3a82e4242aa9a42a219bd287ac29db5a6857fb4916ec99ee05d8458"
+  },
+  "sections": {
+    "wikipedia_polls": "ok",
+    "prediction_markets": "unavailable",
+    "gdelt_headlines": "ok",
+    "macro_series": "ok"
+  },
+  "section_reasons": {
+    "prediction_markets": "no market mapping configured",
+    "gdelt_headlines": "'\"U.S. Bureau of Labor Statistics\" CPI-U sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"Federal Open Market Committee\" FOMC sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"U.S. Bureau of Economic Analysis\" PCE sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"Federal Reserve Board\" 10-year sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"government shutdown\" OR \"lapse in appropriations\" OR \"continuing resolution\" sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"National Defense Authorization Act\" OR NDAA sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; 'LMArena OR \"Chatbot Arena\" leaderboard sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"context window\" \"million tokens\" model release sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"open-weight\" OR \"open weights\" LMArena sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests"
+  }
+}
