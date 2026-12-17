@@ -1,0 +1,24 @@
+{
+  "schema": "fc-packet/2026.10",
+  "day": "2026-12-17",
+  "season": "2026-27-rolling",
+  "built_at": "2026-12-17T03:56:12Z",
+  "packet.json": "c11f1e2294728b5d52ac8df3dc4304cee7c844dac6204b981745113763632a50",
+  "packet.md": "832b43b4565c05972542addc2c40ec6d5f15b382f173479d024b13ef12b823df",
+  "attribution.json": "ed7c846d25868c54b764b4af8b1924d077abb9c24403b4d630f24e5e7df0069c",
+  "raw": {
+    "gdelt_headlines.json": "ada9059a9b4a2bd4bd9483d44739a8315444f036d547ca1a0eac28e616ed4ad8",
+    "macro_series.json": "7a5ddda35355b3c94a1679b627e03958a063d14f48989deb66e75957a6216721",
+    "wikipedia_polls.json": "c67e9b7476d0b1a5304d2de63f80e3b51330ff0de56959f20f0085e5083b546a"
+  },
+  "sections": {
+    "wikipedia_polls": "ok",
+    "prediction_markets": "unavailable",
+    "gdelt_headlines": "ok",
+    "macro_series": "ok"
+  },
+  "section_reasons": {
+    "prediction_markets": "no market mapping configured",
+    "gdelt_headlines": "'\"U.S. Bureau of Labor Statistics\" CPI-U sourcelang:english': ValueError: non-JSON body: 'One or more of your keywords contained an illegal character. To use a dash in a '; '\"Federal Open Market Committee\" FOMC sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"U.S. Bureau of Economic Analysis\" PCE sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"U.S. Bureau of Labor Statistics\" Unemployment sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"Federal Reserve Board\" 10-year sourcelang:english': ValueError: non-JSON body: 'One or more of your keywords contained an illegal character. To use a dash in a '; '\"government shutdown\" OR \"lapse in appropriations\" OR \"continuing resolution\" sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"National Defense Authorization Act\" OR NDAA sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"Speaker of the House\" election ballot sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; 'LMArena OR \"Chatbot Arena\" leaderboard sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"context window\" \"million tokens\" model release sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"open-weight\" OR \"open weights\" LMArena sourcelang:english': ValueError: non-JSON body: \"Queries containing OR'd terms must be surrounded by ().\\n\""
+  }
+}
