@@ -1,0 +1,24 @@
+{
+  "schema": "fc-packet/2026.10",
+  "day": "2026-12-19",
+  "season": "2026-27-rolling",
+  "built_at": "2026-12-19T03:06:03Z",
+  "packet.json": "065a3f6de94b674f519b3f2f44eebfb80165fe3a1038ad234ce548fef1b11d65",
+  "packet.md": "e5758f28d9a5002f5856c775b420613665dfe6681082df57201e0c04e34052d7",
+  "attribution.json": "7c0d515e61930dc9a3543b2fcdcd533f5b4e5c1c34c7a6b6e705d6e27b406d28",
+  "raw": {
+    "gdelt_headlines.json": "be020c169eecc68e3db0f0873a393d5cee195b9d09730d272828fe1bf3b541a6",
+    "wikipedia_polls.json": "0cc83f52d149b320dfcef9428cb7cd5d69aa3168217ffa9aea9cec28dd93bd87"
+  },
+  "sections": {
+    "wikipedia_polls": "ok",
+    "prediction_markets": "unavailable",
+    "gdelt_headlines": "ok",
+    "macro_series": "unavailable"
+  },
+  "section_reasons": {
+    "prediction_markets": "no market mapping configured",
+    "gdelt_headlines": "'\"U.S. Bureau of Labor Statistics\" CPI-U sourcelang:english': ValueError: non-JSON body: 'One or more of your keywords contained an illegal character. To use a dash in a '; '\"Federal Open Market Committee\" FOMC sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"U.S. Bureau of Labor Statistics\" Total sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"U.S. Bureau of Economic Analysis\" PCE sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"U.S. Bureau of Labor Statistics\" Unemployment sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"Federal Reserve Board\" 10-year sourcelang:english': ValueError: non-JSON body: 'One or more of your keywords contained an illegal character. To use a dash in a '; '\"government shutdown\" OR \"lapse in appropriations\" OR \"continuing resolution\" sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"National Defense Authorization Act\" OR NDAA sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"Speaker of the House\" election ballot sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; 'LMArena OR \"Chatbot Arena\" leaderboard sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"context window\" \"million tokens\" model release sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"open-weight\" OR \"open weights\" LMArena sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests",
+    "macro_series": "cpi-headline-yoy: HTTPError: HTTP Error 403: Forbidden; cpi-core-yoy: HTTPError: HTTP Error 403: Forbidden; cpi-headline-mom: HTTPError: HTTP Error 403: Forbidden; unemployment-rate: HTTPError: HTTP Error 403: Forbidden; payrolls-change: HTTPError: HTTP Error 403: Forbidden; ahe-yoy: HTTPError: HTTP Error 403: Forbidden; pce-core-yoy: HTTPError: HTTP Error 403: Forbidden; gdp-advance-saar: HTTPError: HTTP Error 403: Forbidden; ust10y-month-end: HTTPError: HTTP Error 403: Forbidden"
+  }
+}
