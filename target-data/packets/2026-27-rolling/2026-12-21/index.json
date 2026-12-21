@@ -1,0 +1,24 @@
+{
+  "schema": "fc-packet/2026.10",
+  "day": "2026-12-21",
+  "season": "2026-27-rolling",
+  "built_at": "2026-12-21T03:06:39Z",
+  "packet.json": "dafe51aacd13a9031b7d62ab34f1562cf0bfcac7ebbd35b0348108e1009dffa1",
+  "packet.md": "f7c843f7ea9d80a59ffe6fd6a807c8e60eba8e8066ada2bd5ce52d4ba7557766",
+  "attribution.json": "e306ecf48b803d4e68372a80ead71fbf214847697993d0cf8593bb0ed3d17bf0",
+  "raw": {
+    "macro_series.json": "264593936afa385ea86ab49eea3e88f53a73b562e482ca7f91219e9d97c6b250",
+    "wikipedia_polls.json": "e233757fd0338a79d9383e6fbcf72ce698b5cdc309cf7100f02d5c6c66378933"
+  },
+  "sections": {
+    "wikipedia_polls": "ok",
+    "prediction_markets": "unavailable",
+    "gdelt_headlines": "unavailable",
+    "macro_series": "ok"
+  },
+  "section_reasons": {
+    "prediction_markets": "no market mapping configured",
+    "gdelt_headlines": "'\"U.S. Bureau of Labor Statistics\" CPI-U sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"U.S. Bureau of Economic Analysis\" PCE sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"U.S. Bureau of Labor Statistics\" Unemployment sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"Federal Reserve Board\" 10-year sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"government shutdown\" OR \"lapse in appropriations\" OR \"continuing resolution\" sourcelang:english': ValueError: non-JSON body: \"Queries containing OR'd terms must be surrounded by ().\\n\"; '\"National Defense Authorization Act\" OR NDAA sourcelang:english': ValueError: non-JSON body: \"Queries containing OR'd terms must be surrounded by ().\\n\"; '\"Speaker of the House\" election ballot sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; 'LMArena OR \"Chatbot Arena\" leaderboard sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"context window\" \"million tokens\" model release sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"open-weight\" OR \"open weights\" LMArena sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests",
+    "macro_series": "cpi-headline-yoy: HTTPError: HTTP Error 403: Forbidden; cpi-core-yoy: HTTPError: HTTP Error 403: Forbidden; payrolls-change: HTTPError: HTTP Error 403: Forbidden; ahe-yoy: HTTPError: HTTP Error 403: Forbidden; gdp-advance-saar: HTTPError: HTTP Error 403: Forbidden; ust10y-month-end: HTTPError: HTTP Error 403: Forbidden"
+  }
+}
