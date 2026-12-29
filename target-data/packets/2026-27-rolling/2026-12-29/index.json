@@ -1,0 +1,24 @@
+{
+  "schema": "fc-packet/2026.10",
+  "day": "2026-12-29",
+  "season": "2026-27-rolling",
+  "built_at": "2026-12-29T05:18:14Z",
+  "packet.json": "a9193ee0bbbf582d312d04b20a6c36e0eb016b8d95468f281fbe543c2be07ed6",
+  "packet.md": "ebab5ac5ca2e7ad4eb4412a925dd8f4b05e6fc89812a027016c93cd1931c5481",
+  "attribution.json": "b59c66f38c5d02c6783a9c1b9920714dd30830c863190a0a43786953952a52c4",
+  "raw": {
+    "gdelt_headlines.json": "d37a7d0ec8d8946a65c6e248e387eda3e888958b811affc7cbe66320a1dd9f84",
+    "macro_series.json": "f9ff1c8b86cc4589fa8e2215eb027933226c633d1563f58bbb19c817a51dbe16",
+    "wikipedia_polls.json": "556981025701c89d7aae8734145e72c6b4c4add76ab991b8761e78acb94553e8"
+  },
+  "sections": {
+    "wikipedia_polls": "ok",
+    "prediction_markets": "unavailable",
+    "gdelt_headlines": "ok",
+    "macro_series": "ok"
+  },
+  "section_reasons": {
+    "prediction_markets": "no market mapping configured",
+    "gdelt_headlines": "'\"U.S. Bureau of Labor Statistics\" CPI-U sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"Federal Open Market Committee\" FOMC sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"U.S. Bureau of Labor Statistics\" Total sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"U.S. Bureau of Economic Analysis\" PCE sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"U.S. Bureau of Labor Statistics\" Unemployment sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"Federal Reserve Board\" 10-year sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"government shutdown\" OR \"lapse in appropriations\" OR \"continuing resolution\" sourcelang:english': ValueError: non-JSON body: \"Queries containing OR'd terms must be surrounded by ().\\n\"; '\"National Defense Authorization Act\" OR NDAA sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"Speaker of the House\" election ballot sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; 'LMArena OR \"Chatbot Arena\" leaderboard sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"context window\" \"million tokens\" model release sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"open-weight\" OR \"open weights\" LMArena sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests"
+  }
+}
