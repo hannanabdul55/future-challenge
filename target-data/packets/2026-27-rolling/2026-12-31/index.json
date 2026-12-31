@@ -1,0 +1,24 @@
+{
+  "schema": "fc-packet/2026.10",
+  "day": "2026-12-31",
+  "season": "2026-27-rolling",
+  "built_at": "2026-12-31T04:19:01Z",
+  "packet.json": "46532aa19e130c29531810e70abe7a733bc26707201e86b9552975a3e815d212",
+  "packet.md": "03f7bc150a92a05989bb7e30458433a0d563304c80703868a7b0cb59b44b290e",
+  "attribution.json": "731457cca45a2ab89934907235f7f956aaaab2510402b6cd3239fcf575c97861",
+  "raw": {
+    "gdelt_headlines.json": "812368f3387a8cc7fbe5de6e8a7d40406ffe18cd2abb81892c51c07a79e15ed1",
+    "macro_series.json": "398b89bab4de87daabb80b9afef9273cef47d78ce231100133f12962f52ac1f7",
+    "wikipedia_polls.json": "57f1a05728abcc562190ddd7b1fa44e6bb08181661607479491864db82b6028a"
+  },
+  "sections": {
+    "wikipedia_polls": "ok",
+    "prediction_markets": "unavailable",
+    "gdelt_headlines": "ok",
+    "macro_series": "ok"
+  },
+  "section_reasons": {
+    "prediction_markets": "no market mapping configured",
+    "gdelt_headlines": "'\"U.S. Bureau of Labor Statistics\" CPI-U sourcelang:english': ValueError: non-JSON body: 'One or more of your keywords contained an illegal character. To use a dash in a '; '\"Federal Open Market Committee\" FOMC sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"U.S. Bureau of Economic Analysis\" PCE sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"U.S. Bureau of Labor Statistics\" Unemployment sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"Federal Reserve Board\" 10-year sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"government shutdown\" OR \"lapse in appropriations\" OR \"continuing resolution\" sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"National Defense Authorization Act\" OR NDAA sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"Speaker of the House\" election ballot sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; 'LMArena OR \"Chatbot Arena\" leaderboard sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"context window\" \"million tokens\" model release sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"open-weight\" OR \"open weights\" LMArena sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests"
+  }
+}
