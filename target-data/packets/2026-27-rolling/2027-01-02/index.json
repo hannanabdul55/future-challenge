@@ -1,0 +1,24 @@
+{
+  "schema": "fc-packet/2026.10",
+  "day": "2027-01-02",
+  "season": "2026-27-rolling",
+  "built_at": "2027-01-02T04:03:43Z",
+  "packet.json": "76cc5e1ea4f84f745b223bab9b3b63eeec80cfb841599019432de587ca63a608",
+  "packet.md": "53d154f218941572c087784ae3cc244612da707c9bd24c274da3281d1e6987ee",
+  "attribution.json": "8ea9c463c09adf0772add33a23b75c670ffcef95a1d78ae3e4e42d5f5ba5ae76",
+  "raw": {
+    "gdelt_headlines.json": "76ad0de9e965eb1c90343b210da7facf359ba6a30b8c5302464844b944219391",
+    "macro_series.json": "156ef5c73378377bd0a232174db8d3ae5fd7ac495de86cff9491ac2c62994e21",
+    "wikipedia_polls.json": "698b6f581ae1bddc09ec3697e17410940b5b0f156b1113253d1cf246467556a3"
+  },
+  "sections": {
+    "wikipedia_polls": "ok",
+    "prediction_markets": "unavailable",
+    "gdelt_headlines": "ok",
+    "macro_series": "ok"
+  },
+  "section_reasons": {
+    "prediction_markets": "no market mapping configured",
+    "gdelt_headlines": "'\"U.S. Bureau of Labor Statistics\" CPI-U sourcelang:english': ValueError: non-JSON body: 'One or more of your keywords contained an illegal character. To use a dash in a '; '\"U.S. Bureau of Labor Statistics\" Total sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"U.S. Bureau of Economic Analysis\" PCE sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"U.S. Bureau of Labor Statistics\" Unemployment sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"Federal Reserve Board\" 10-year sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"government shutdown\" OR \"lapse in appropriations\" OR \"continuing resolution\" sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"National Defense Authorization Act\" OR NDAA sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; 'LMArena OR \"Chatbot Arena\" leaderboard sourcelang:english': ValueError: non-JSON body: \"Queries containing OR'd terms must be surrounded by ().\\n\"; '\"context window\" \"million tokens\" model release sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests; '\"open-weight\" OR \"open weights\" LMArena sourcelang:english': HTTPError: HTTP Error 429: Too Many Requests"
+  }
+}
